@@ -1,6 +1,6 @@
 # Jeffrey Aboh
 
-> Personal website of Jeffrey Aboh, a team lead and senior software and AI engineer at Ethion Technologies.
+> Personal website of Jeffrey Aboh, a team lead and software and AI engineer at Ethion Technologies.
 
 Jeffrey Aboh builds web and mobile products, API services, and AI-enabled experiences. His work combines hands-on full-stack engineering with product engineering, team leadership, and business development.
 
